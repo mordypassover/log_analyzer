@@ -10,3 +10,7 @@ def check_unsafe_source(filepath):
     unsafe=[l for l in check if l[3] in ['22','23','3389']]
     return unsafe
 
+def check_oversize(filepath):
+    check=read_to_list(filepath)
+    oversize=[l for l in check if int(l[-1])>5000]
+    return oversize
