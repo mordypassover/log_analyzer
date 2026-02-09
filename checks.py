@@ -5,3 +5,8 @@ def check_source(filepath):
     public=[l for l in check if not l[1].startswith('10.')  and not l[1].startswith('192.168')]
     return public
 
+def check_unsafe_source(filepath):
+    check=check_source(filepath)
+    unsafe=[l for l in check if l[3] in ['22','23','3389']]
+    return unsafe
+
