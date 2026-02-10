@@ -1,5 +1,5 @@
 def read_to_list(filepath):
     with open(filepath,'r') as f:
-        line_list=[f.readline().strip().split(',') for line in f]
+        line_list=[line.strip().split(',') for line in f]
         return line_list
 

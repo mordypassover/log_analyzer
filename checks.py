@@ -15,3 +15,6 @@ def check_oversize(filepath):
     oversize=[l for l in check if int(l[-1])>5000]
     return oversize
 
+def check_time(filepath):
+    data = read_to_list(filepath)
+    return [l for l in data if int(l[0].split()[1].split(':')[0]) < 6]
