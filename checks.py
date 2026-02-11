@@ -6,7 +6,7 @@ def check_source(filepath):
     return public
 
 def check_unsafe_source(filepath):
-    check=check_source(filepath)
+    check=read_to_list(filepath)
     unsafe=[l for l in check if l[3] in ['22','23','3389']]
     return unsafe
 
