@@ -42,3 +42,7 @@ def analyze_unsafe(filepath):
             analysis[line[1]] = problems
     return analysis
 
+def analyze_2plus_unsafe(filepath):
+    all_unsafe=analyze_unsafe(filepath)
+    analysis={key:val for key,val in all_unsafe.items() if len(val)>=2}
+    return analysis
